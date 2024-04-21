@@ -82,17 +82,11 @@ environment.  The following examples uses [pyenv][].  There are
 much effort.  `TODO: add instructions for pyvenv and virtualenv`
 
 ```shell
-pyenv install 2.7.11
-pyenv install 3.4.4
+pyenv install {Specify the latest Python3 version}
 
-pyenv virtualenv 2.7.11 neovim2
-pyenv virtualenv 3.4.4 neovim3
+pyenv virtualenv {Specify the latest Python3 version} neovim
 
-pyenv activate neovim2
-pip install neovim
-pyenv which python  # Note the path
-
-pyenv activate neovim3
+pyenv activate neovim
 pip install neovim
 pyenv which python  # Note the path
 
